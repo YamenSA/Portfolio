@@ -2,6 +2,16 @@
 
 Artificial Intelligence student at BTU Cottbus-Senftenberg. I work with clients to understand their day-to-day processes, turn requirements into software with AI coding agents and bring projects into use.
 
+## [Fadio · Offline operations for barbershops](Fadio/README.md)
+
+[![Fadio on a shared tablet](Fadio/assets/branding/hero.png)](Fadio/README.md)
+
+**Pilot in two barbershops** · Flutter, Dart, SQLite
+
+Barbers share a tablet to record services, track tips and close the day even when the internet is down. I defined the product with input from the shops, designed the tablet interface, directed AI coding agents and coordinated the pilot.
+
+[Watch the 66-second demo](Fadio/README.md#product-demo) · [Screenshots](Fadio/README.md#product-gallery) · [Architecture](Fadio/docs/architecture.md)
+
 ## Applied AI
 
 ### [Personal AI Assistant · Email automation](Personal-AI-Assistant/README.md)
