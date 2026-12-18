@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Demo 1 – Email-based AI interaction (illustrative example)</title>
+  <rect width="900" height="640" rx="16" fill="#f6f8fa"/>
+  <text x="40" y="48" font-size="22" font-weight="700" fill="#1f2328">Email-based AI interaction</text>
+  <rect x="640" y="26" width="220" height="30" rx="15" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="750" y="46" font-size="13" text-anchor="middle" fill="#7d4e00" font-weight="600">Illustrative example · synthetic</text>
+
+  <!-- incoming -->
+  <rect x="40" y="80" width="820" height="230" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="40" y="80" width="820" height="44" rx="12" fill="#ddf4ff"/>
+  <rect x="40" y="108" width="820" height="16" fill="#ddf4ff"/>
+  <text x="60" y="108" font-size="14" font-weight="700" fill="#0969da">INCOMING EMAIL</text>
+  <text x="60" y="148" font-size="13" fill="#57606a">From: alex@example.com    To: assistant@example.com</text>
+  <text x="60" y="170" font-size="13" fill="#57606a">Subject: Help me structure my week</text>
+  <line x1="60" y1="184" x2="840" y2="184" stroke="#eaeef2"/>
+  <g font-size="15" fill="#1f2328">
+    <text x="60" y="212">Hi, I have three things to do this week: finish the database</text>
+    <text x="60" y="236">assignment (due Friday), prepare a 10-minute talk on neural</text>
+    <text x="60" y="260">networks, and clean up my notes. Can you put them in a sensible</text>
+    <text x="60" y="284">order?</text>
+  </g>
+
+  <!-- arrow -->
+  <path d="M450 316 v28" stroke="#8c959f" stroke-width="2" fill="none"/>
+  <path d="M443 338 l7 9 l7 -9" stroke="#8c959f" stroke-width="2" fill="none"/>
+  <text x="470" y="336" font-size="12" fill="#57606a">verified, filtered, rate-limited, sent to the LLM, reply drafted</text>
+
+  <!-- reply -->
+  <rect x="40" y="356" width="820" height="260" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="40" y="356" width="820" height="44" rx="12" fill="#dafbe1"/>
+  <rect x="40" y="384" width="820" height="16" fill="#dafbe1"/>
+  <text x="60" y="384" font-size="14" font-weight="700" fill="#1a7f37">ASSISTANT REPLY (example of the style, not a recorded output)</text>
+  <text x="60" y="424" font-size="13" fill="#57606a">From: assistant@example.com    To: alex@example.com</text>
+  <text x="60" y="446" font-size="13" fill="#57606a">Subject: Re: Help me structure my week</text>
+  <line x1="60" y1="460" x2="840" y2="460" stroke="#eaeef2"/>
+  <g font-size="15" fill="#1f2328">
+    <text x="60" y="488">Here is a possible order:</text>
+    <text x="60" y="514">1. Database assignment – fixed deadline on Friday, so start first.</text>
+    <text x="60" y="538">2. Talk on neural networks – needs preparation time and practice.</text>
+    <text x="60" y="562">3. Clean up notes – flexible, fill gaps between the other tasks.</text>
+    <text x="60" y="594">Tell me how many hours you have per day and I can make a schedule.</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Demo 3 – Memory experiment with honest limitations</title>
+  <rect width="900" height="640" rx="16" fill="#f6f8fa"/>
+  <text x="40" y="48" font-size="22" font-weight="700" fill="#1f2328">Memory experiment</text>
+  <rect x="470" y="26" width="390" height="30" rx="15" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="665" y="46" font-size="13" text-anchor="middle" fill="#0550ae" font-weight="600">Measured locally · temp database · no LLM · no network</text>
+
+  <text x="40" y="88" font-size="14" fill="#57606a">Setup: synthetic user alex@example.com, embeddings disabled (as in the last known deployment state).</text>
+
+  <rect x="40" y="104" width="820" height="86" rx="12" fill="#fff" stroke="#d0d7de"/>
+  <text x="60" y="130" font-size="13" font-weight="700" fill="#0969da">1 · STORE (explicit command)</text>
+  <text x="60" y="156" font-size="15" fill="#1f2328">"Merk dir: Das Projekt Quarzfeld verwendet die Datenbank Tellur-DB."</text>
+  <text x="60" y="178" font-size="13" fill="#1a7f37" font-weight="600">Result: action = create, status = created</text>
+
+  <text x="40" y="226" font-size="14" font-weight="700" fill="#1f2328">2 · RETRIEVE: three later questions (lexical matching only)</text>
+
+  <g font-size="14">
+    <rect x="40" y="240" width="820" height="72" rx="12" fill="#fff" stroke="#4ac26b"/>
+    <text x="60" y="266" fill="#1f2328">Q1: "Welche Datenbank nutzt das Projekt Quarzfeld?"</text>
+    <text x="60" y="290" font-size="13" fill="#1a7f37" font-weight="600">1 hit · the stored fact is found (shared keywords)</text>
+
+    <rect x="40" y="324" width="820" height="72" rx="12" fill="#fff" stroke="#d4a72c"/>
+    <text x="60" y="350" fill="#1f2328">Q2: "Which storage engine backs the Quartz-field initiative?"</text>
+    <text x="60" y="374" font-size="13" fill="#9a6700" font-weight="600">0 hits · paraphrase in another language, no shared keywords → not found</text>
+
+    <rect x="40" y="408" width="820" height="72" rx="12" fill="#fff" stroke="#d1242f"/>
+    <text x="60" y="434" fill="#1f2328">Q3: "Welches Protokoll nutzt das Projekt Borealis?"  (a project that was never stored)</text>
+    <text x="60" y="458" font-size="13" fill="#cf222e" font-weight="600">1 hit · unrelated memory returned because generic words overlap ("nutzt", "Projekt")</text>
+  </g>
+
+  <rect x="40" y="500" width="820" height="116" rx="12" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="60" y="526" font-size="14" font-weight="700" fill="#7d4e00">What this shows</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="60" y="550">• Storing via an explicit command and retrieving by shared keywords works.</text>
+    <text x="60" y="572">• Without embeddings, paraphrases are missed and generic words can cause false matches.</text>
+    <text x="60" y="594">• This is why long-term memory is presented as experimental, not as a finished feature.</text>
+  </g>
+</svg>
